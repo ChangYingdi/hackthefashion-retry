@@ -1,0 +1,43 @@
+// Seed catalogue: one-of-one secondhand pieces.
+// garmentImageUrl is null for seed pieces (no hosted product photo yet):
+// live try-on then asks for a garment photo upload, which the server
+// forwards to Clothsy POST /images. A real seller listing would set
+// garmentImageUrl to its HTTPS product photo instead.
+export const LISTINGS = [
+  { id:'rt-001', title:'Cropped denim jacket', brand:'Levi\u2019s (vintage)', category:'Jackets',
+    size:'M', priceUSD:38, retailUSD:98, condition:'Very good', conditionScore:8.5,
+    flaws:['Light fade at elbows','One replaced button (cuff)'],
+    measurementsCm:{ chest:104, waist:96, length:52, sleeve:60 },
+    fabric:'100% cotton denim', seller:'Marta K. \u00b7 214 sales \u00b7 4.9', hue:214, pattern:'denim',
+    garmentImageUrl:null, co2SavedKg:11.2, waterSavedL:2900 },
+  { id:'rt-002', title:'Bias-cut silk slip dress', brand:'Unbranded 90s', category:'Dresses',
+    size:'S', priceUSD:44, retailUSD:140, condition:'Excellent', conditionScore:9.2,
+    flaws:['Pinhead pull near hem (photographed)'],
+    measurementsCm:{ chest:88, waist:76, length:118 },
+    fabric:'100% silk', seller:'June P. \u00b7 87 sales \u00b7 5.0', hue:338, pattern:'silk',
+    garmentImageUrl:null, co2SavedKg:8.4, waterSavedL:1800 },
+  { id:'rt-003', title:'Pleated wool trousers', brand:'COS', category:'Trousers',
+    size:'32', priceUSD:29, retailUSD:115, condition:'Good', conditionScore:7.8,
+    flaws:['Slight shine at seat','Hem let down 2 cm (visible stitch line)'],
+    measurementsCm:{ waist:84, length:102, inseam:74 },
+    fabric:'78% wool, 22% recycled poly', seller:'Dev A. \u00b7 342 sales \u00b7 4.8', hue:36, pattern:'wool',
+    garmentImageUrl:null, co2SavedKg:9.6, waterSavedL:1500 },
+  { id:'rt-004', title:'Oversized camel coat', brand:'Max Mara (Weekend)', category:'Coats',
+    size:'L', priceUSD:86, retailUSD:420, condition:'Very good', conditionScore:8.8,
+    flaws:['One moth nibble inside collar (not visible worn)'],
+    measurementsCm:{ chest:118, waist:112, length:108, sleeve:62 },
+    fabric:'80% virgin wool, 20% cashmere', seller:'Marta K. \u00b7 214 sales \u00b7 4.9', hue:28, pattern:'wool',
+    garmentImageUrl:null, co2SavedKg:24.5, waterSavedL:4200 },
+  { id:'rt-005', title:'Striped Breton long-sleeve', brand:'Armor-Lux', category:'Tops',
+    size:'M', priceUSD:18, retailUSD:65, condition:'Good', conditionScore:7.5,
+    flaws:['Faint underarm shadow','Cuffs slightly stretched'],
+    measurementsCm:{ chest:100, waist:94, length:66, sleeve:58 },
+    fabric:'100% heavyweight cotton', seller:'Theo R. \u00b7 56 sales \u00b7 4.7', hue:222, pattern:'stripe',
+    garmentImageUrl:null, co2SavedKg:5.1, waterSavedL:2200 },
+  { id:'rt-006', title:'Pleated midi skirt', brand:'& Other Stories', category:'Skirts',
+    size:'S', priceUSD:24, retailUSD:89, condition:'Excellent', conditionScore:9.0,
+    flaws:['No visible flaws'],
+    measurementsCm:{ waist:70, length:82 },
+    fabric:'Recycled polyester satin', seller:'June P. \u00b7 87 sales \u00b7 5.0', hue:152, pattern:'silk',
+    garmentImageUrl:null, co2SavedKg:6.3, waterSavedL:1100 },
+];

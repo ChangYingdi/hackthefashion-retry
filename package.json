@@ -1,0 +1,1 @@
+{"description":"ReTry — secondhand, tried on first. One-of-one resale with measurement fit scoring and Clothsy AI virtual try-on.","engines":{"node":">=18"},"name":"retry-secondhand-tryon","private":true,"scripts":{"start":"node server/server.mjs","test":"node test/smoke.mjs"},"type":"module","version":"0.1.0"}

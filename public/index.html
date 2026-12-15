@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReTry — secondhand, tried on first</title>
+<meta name="description" content="One-of-one secondhand pieces scored against your measurements, with Clothsy AI virtual try-on before you buy.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="logo">Re<span>Try</span></div>
+  <p class="tag">Every piece is one of one. No size run, no returns — so try it on before it&rsquo;s gone.</p>
+  <div class="mode" id="modeBadge">checking try-on mode&hellip;</div>
+</header>
+
+<section class="profile card">
+  <h2>Your fit profile</h2>
+  <p class="dim">Secondhand sizing lies; measurements don&rsquo;t. We score every piece against your body, then you see it on you.</p>
+  <div class="row">
+    <label>Chest (cm)<input id="pfChest" type="number" min="60" max="160" value="96"></label>
+    <label>Waist (cm)<input id="pfWaist" type="number" min="50" max="160" value="80"></label>
+    <label>Fit you like
+      <select id="pfFit"><option value="close">Close</option><option value="regular" selected>Regular</option><option value="relaxed">Relaxed</option></select>
+    </label>
+  </div>
+</section>
+
+<section class="filters card">
+  <div class="row">
+    <label>Category
+      <select id="fCat"><option value="">All</option></select>
+    </label>
+    <label>Max price (USD)<input id="fPrice" type="range" min="15" max="100" value="100"><span id="fPriceVal">$100</span></label>
+    <label>Min. condition
+      <select id="fCond"><option value="0">Any</option><option value="8">Very good +</option><option value="9">Excellent</option></select>
+    </label>
+    <label>Sort
+      <select id="fSort"><option value="fit">Best fit for me</option><option value="price">Price, low first</option><option value="saving">Biggest saving</option></select>
+    </label>
+  </div>
+</section>
+
+<main>
+  <div id="grid" class="grid"></div>
+  <aside id="shortlist" class="card">
+    <h2>Shortlist</h2>
+    <p class="dim">One of one means deciding fast. Try pieces on, keep the contenders here, compare side by side.</p>
+    <div id="shortItems"><p class="dim">Nothing yet — tap &ldquo;Shortlist&rdquo; on a piece.</p></div>
+    <div id="impact"></div>
+  </aside>
+</main>
+
+<div id="drawer" class="drawer" hidden role="dialog" aria-modal="true" aria-label="Piece detail and virtual try-on">
+  <div class="drawer-box">
+    <button id="drawerClose" class="ghost" aria-label="Close">&times;</button>
+    <div id="drawerBody"></div>
+  </div>
+</div>
+
+<footer>
+  <p>Try-ons run on the Clothsy AI try-on API from our server — your photo is used for the try-on you asked for, nothing else.
+     CO&#8322;/water figures are rough per-garment estimates, shown to size the win, not as audited numbers.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
